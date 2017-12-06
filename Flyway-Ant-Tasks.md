@@ -1,5 +1,3 @@
-#  Flyway Ant Tasks
-
 Flyway Ant plugin provided as an AntLib.
 
 ## Dependency
