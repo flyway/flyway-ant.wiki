@@ -31,7 +31,7 @@ Flyway Ant plugin provided as an AntLib.
 
 ## Tasks
 
-| Name           | Description | 
+| Name                 | Description |
 | -------------------- | ------------|
 | [migrate](Migrate)   | Migrates the database. |
 | [clean](Clean)       | Drops all objects in the configured schemas. |
