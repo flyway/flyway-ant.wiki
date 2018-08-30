@@ -2,7 +2,7 @@ Flyway Pro only!
 
 Undoes the most recently applied versioned migration.
 
-![Undo](https://raw.githubusercontent.com/ttulka/flyway-ant-web/master/img/command-undo.png)
+![Undo](https://flywaydb.org/assets/balsamiq/command-undo.png)
 
 If `target` is specified, Flyway will attempt to undo versioned migrations in the order they were applied until it hits one with a version below the target. If `group` is active, Flyway will attempt to undo all these migrations within a single transaction.
 
