@@ -23,6 +23,7 @@ Repairs the Flyway metadata table. This will perform the following actions:
 | table | NO | schema_version | The name of Flyway&#x27;s metadata table.<br/>By default (single-schema mode) the metadata table is placed in the default schema for the connection provided by the datasource.<br/>When the *flyway.schemas* property is set (multi-schema mode), the metadata table is placed in the first schema of the list. |
 | locations | NO | db/migration | Locations to scan recursively for migrations. The location type is determined by its prefix.<br/> Unprefixed locations or locations starting with <code>classpath:</code> point to a package on the classpath and may contain both sql and java-based migrations.<br/>Locations starting with <code>filesystem:</code> point to a directory on the filesystem and may only contain sql migrations. |
 | sqlMigrationPrefix | NO | V | The file name prefix for Sql migrations |
+| undoSqlMigrationPrefix  | NO | U | (Flyway Pro only) The file name prefix for undo SQL migrations.<br/>Undo SQL migrations are responsible for undoing the effects of the versioned migration with the same version.<br/>They have the following file name structure: prefixVERSIONseparatorDESCRIPTIONsuffix , which using the defaults translates to U1.1__My_description.sql |
 | repeatableSqlMigrationPrefix | NO | R | The file name prefix for repeatable Sql migrations |
 | sqlMigrationSeparator | NO | __ | The file name separator for Sql migrations |
 | sqlMigrationSuffixes | NO | .sql | The file name suffixes for Sql migrations, comma-separated |
