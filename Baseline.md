@@ -26,6 +26,7 @@ Baselines an existing database, excluding all migrations up to and including bas
 | baselineDescription | NO | <nobr>&lt;&lt; Flyway Baseline &gt;&gt;</nobr> | The description to tag an existing schema with when executing baseline |
 | classpath | NO |  | The Ant classpath used to load the JDBC driver and the migrations |
 | classpathref | NO |  | The Ant classpath reference used to load the JDBC driver and the migrations |
+| licenseKey | NO | *none* | (Flyway Pro only) Flyway's license key. |
 
 ## Sample configuration
 
