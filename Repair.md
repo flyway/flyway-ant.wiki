@@ -40,6 +40,7 @@ Repairs the Flyway metadata table. This will perform the following actions:
 | skipDefaultCallbacks | NO | false | Whether default built-in callbacks (sql) should be skipped. If true, only custom callbacks are used. |
 | classpath | NO |  | The Ant classpath used to load the JDBC driver and the migrations |
 | classpathref | NO |  | The Ant classpath reference used to load the JDBC driver and the migrations |
+| licenseKey | NO | *none* | (Flyway Pro only) Flyway's license key. |
 
 ## Sample configuration
 
