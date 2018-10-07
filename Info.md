@@ -16,6 +16,8 @@ Prints the details and status information about all the migrations.
 | driver | NO | *Auto-detected based on url* | The fully qualified classname of the jdbc driver to use to connect to the database |
 | user | NO |  | The user to use to connect to the database |
 | password | NO |  | The password to use to connect to the database |
+| connectRetries | NO | 0 | The maximum number of retries when attempting to connect to the database. After each failed attempt, Flyway will wait 1 second before attempting to connect again, up to the maximum number of times specified by connectRetries. |
+| initSql | NO | *none* | The SQL statements to run to initialize a new database connection immediately after opening it. |
 | schemas | NO | *default schema of the connection* | Case-sensitive list of schemas managed by Flyway.<br/>The first schema will be the one containing the metadata table. |
 | table | NO | schema_version | The name of Flyway&#x27;s metadata table.<br/>By default (single-schema mode) the metadata table is placed in the default schema for the connection provided by the datasource.<br/>When the *flyway.schemas* property is set (multi-schema mode), the metadata table is placed in the first schema of the list. |
 | locations | NO | db/migration | Locations to scan recursively for migrations. The location type is determined by its prefix.<br/>Unprefixed locations or locations starting with <code>classpath:</code> point to a package on the classpath and may contain both sql and java-based migrations.<br/>Locations starting with <code>filesystem:</code> point to a directory on the filesystem and may only contain sql migrations. |
@@ -37,6 +39,7 @@ Prints the details and status information about all the migrations.
 | outOfOrder | NO | false | Allows migrations to be run "out of order".<p>If you already have versions 1 and 3 applied, and now a version 2 is found, it will be applied too instead of being ignored.</p> |
 | classpath | NO |  | The Ant classpath used to load the JDBC driver and the migrations |
 | classpathref | NO |  | The Ant classpath reference used to load the JDBC driver and the migrations |
+| licenseKey | NO | *none* | (Flyway Pro only) Flyway's license key. |
 
 ## Sample configuration
 
