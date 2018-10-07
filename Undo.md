@@ -32,6 +32,8 @@ There is no undo functionality for repeatable migrations. In that case the repea
 | driver | NO | *Auto-detected based on url* | The fully qualified classname of the jdbc driver to use to connect to the database |
 | user | NO |  | The user to use to connect to the database |
 | password | NO |  | The password to use to connect to the database |
+| connectRetries | NO | 0 | The maximum number of retries when attempting to connect to the database. After each failed attempt, Flyway will wait 1 second before attempting to connect again, up to the maximum number of times specified by connectRetries. |
+| initSql | NO | *none* | The SQL statements to run to initialize a new database connection immediately after opening it. |
 | schemas | NO | *default schema of the connection* | Case-sensitive list of schemas managed by Flyway.<br/> The first schema in the list will be automatically set as the default one during the migration. It will also be the one containing the metadata table. |
 | table | NO | schema_version | The name of Flyway&#x27;s metadata table.<br/>By default (single-schema mode) the metadata table is placed in the default schema for the connection provided by the datasource.<br/>When the *flyway.schemas* property is set (multi-schema mode), the metadata table is placed in the first schema of the list. |
 | locations | NO | db/migration | Locations to scan recursively for migrations. The location type is determined by its prefix.<br/> Unprefixed locations or locations starting with <code>classpath:</code> point to a package on the classpath and may contain both sql and java-based migrations.<br/>Locations starting with <code>filesystem:</code> point to a directory on the filesystem and may only contain sql migrations. |
@@ -57,6 +59,9 @@ There is no undo functionality for repeatable migrations. In that case the repea
 | installedBy | NO | *Current database user* | The username that will be recorded in the metadata table as having applied the migration |
 | classpath | NO |  | The Ant classpath used to load the JDBC driver and the migrations |
 | classpathref | NO |  | The Ant classpath reference used to load the JDBC driver and the migrations |
+| errorOverrides | NO | *none* | (Flyway Pro only) Rules for the built-in error handling that lets you override specific SQL states and errors codes from error to warning or from warning to error.<br>Each error override has the following format: `STATE:12345:W`. It is a 5 character SQL state, a colon, the SQL error code, a colon and finally the desired behavior that should override the initial one. The following behaviors are accepted: `W` to force a warning and `E` to force an error.<br>For example, to force Oracle stored procedure compilation issues to produce errors instead of warnings, the following errorOverride can be used: `99999:17110:E`.<br>Comma-separated. |
+| dryRunOutput | NO | *Execute directly against the database* | (Flyway Pro only) The file where to output the SQL statements of a migration dry run. If the file specified is in a non-existent directory, Flyway will create all directories and parent directories as needed. Omit to use the default mode of executing the SQL statements directly against the database. |
+| licenseKey | NO | *none* | (Flyway Pro only) Flyway's license key. |
 
 ## Sample configuration
 
