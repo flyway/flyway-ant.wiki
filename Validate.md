@@ -54,6 +54,8 @@ Validation fails if
 | ignoreFutureMigrations | NO | true | Ignore future migrations when reading the metadata table. These are migrations that were performed by a newer deployment of the application that are not yet available in this version. For example: we have migrations available on the classpath up to version 3.0. The metadata table indicates that a migration to version 4.0 (unknown to us) has already been applied. Instead of bombing out (fail fast) with an exception, a warning is logged and Flyway continues normally. This is useful for situations where one must be able to redeploy an older version of the application after the database has been migrated by a newer one. |
 | classpath | NO |  | The Ant classpath used to load the JDBC driver and the migrations |
 | classpathref | NO |  | The Ant classpath reference used to load the JDBC driver and the migrations |
+| oracleSqlplus | NO | *false* | (Flyway Pro only) Whether to Flyway's support for Oracle SQL*Plus commands should be activated. |
+| oracleSqlplusWarn | NO | *false* | (Flyway Pro only) Whether Flyway should issue a warning instead of an error whenever it encounters an Oracle SQL*Plus statement it doesn't yet support. |
 | licenseKey | NO | *none* | (Flyway Pro only) Flyway's license key. |
 
 ## Sample configuration
