@@ -5,7 +5,7 @@ Prints the details and status information about all the migrations.
 ## Usage
 
 ```
-<flyway:info />
+<flyway:info/>
 <flyway:info url="jdbc:postgresql://xxx/dbname" sqlMigrationPrefix="C" outOfOrder="true"/>
 ```
 
