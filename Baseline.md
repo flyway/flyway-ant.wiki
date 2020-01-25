@@ -22,6 +22,7 @@ Baselines an existing database, excluding all migrations up to and including bas
 | table | NO | schema_version | The name of Flyway&#x27;s metadata table.<br/>By default (single-schema mode) the metadata table is placed in the default schema for the connection provided by the datasource.<br/>When the *flyway.schemas* property is set (multi-schema mode), the metadata table is placed in the first schema of the list. |
 | callbacks | NO |  | Fully qualified class names of <a href="https://flywaydb.org/documentation/api/javadoc/org/flywaydb/core/api/callback/FlywayCallback">FlywayCallback</a> implementations to use to hook into the Flyway lifecycle. |
 | skipDefaultCallbacks | NO | false | Whether default built-in callbacks (sql) should be skipped. If true, only custom callbacks are used. |
+| validateMigrationNaming | NO | false | Whether to ignore migration files whose names do not match the naming conventions. If false, files with invalid names are ignored and Flyway continues normally. If true, Flyway fails fast and lists the offending files. |
 | baselineVersion | NO | 1 | The version to tag an existing schema with when executing baseline |
 | baselineDescription | NO | <nobr>&lt;&lt; Flyway Baseline &gt;&gt;</nobr> | The description to tag an existing schema with when executing baseline |
 | classpath | NO |  | The Ant classpath used to load the JDBC driver and the migrations |
