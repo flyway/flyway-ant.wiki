@@ -38,6 +38,7 @@ Repairs the Flyway metadata table. This will perform the following actions:
 | skipDefaultResolvers | NO | false | Whether default built-in resolvers (sql, jdbc and spring-jdbc) should be skipped. If true, only custom resolvers are used. |
 | callbacks | NO |  | Fully qualified class names of <a href="https://flywaydb.org/documentation/api/javadoc/org/flywaydb/core/api/callback/FlywayCallback">FlywayCallback</a> implementations to use to hook into the Flyway lifecycle. |
 | skipDefaultCallbacks | NO | false | Whether default built-in callbacks (sql) should be skipped. If true, only custom callbacks are used. |
+| validateMigrationNaming | NO | false | Whether to ignore migration files whose names do not match the naming conventions. If false, files with invalid names are ignored and Flyway continues normally. If true, Flyway fails fast and lists the offending files. |
 | classpath | NO |  | The Ant classpath used to load the JDBC driver and the migrations |
 | classpathref | NO |  | The Ant classpath reference used to load the JDBC driver and the migrations |
 | licenseKey | NO | *none* | (Flyway Pro only) Flyway's license key. |
