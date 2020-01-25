@@ -36,6 +36,7 @@ Prints the details and status information about all the migrations.
 | skipDefaultResolvers | NO | false | Whether default built-in resolvers (sql, jdbc and spring-jdbc) should be skipped. If true, only custom resolvers are used. |
 | callbacks | NO |  | Fully qualified class names of <a href="https://flywaydb.org/documentation/api/javadoc/org/flywaydb/core/api/callback/FlywayCallback">FlywayCallback</a> implementations to use to hook into the Flyway lifecycle. |
 | skipDefaultCallbacks | NO | false | Whether default built-in callbacks (sql) should be skipped. If true, only custom callbacks are used. |
+| validateMigrationNaming | NO | false | Whether to ignore migration files whose names do not match the naming conventions. If false, files with invalid names are ignored and Flyway continues normally. If true, Flyway fails fast and lists the offending files. |
 | target | NO | *latest version* | The target version up to which Flyway should consider migrations. Migrations with a higher version number will be ignored. The special value <code>current</code> designates the current version of the schema. |
 | outOfOrder | NO | false | Allows migrations to be run "out of order".<p>If you already have versions 1 and 3 applied, and now a version 2 is found, it will be applied too instead of being ignored.</p> |
 | classpath | NO |  | The Ant classpath used to load the JDBC driver and the migrations |
