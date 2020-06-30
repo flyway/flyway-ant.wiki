@@ -18,7 +18,8 @@ Baselines an existing database, excluding all migrations up to and including bas
 | password | NO |  | The password to use to connect to the database |
 | connectRetries | NO | 0 | The maximum number of retries when attempting to connect to the database. After each failed attempt, Flyway will wait 1 second before attempting to connect again, up to the maximum number of times specified by connectRetries. |
 | initSql | NO | *none* | The SQL statements to run to initialize a new database connection immediately after opening it. |
-| schemas | NO | *default schema of the connection* | Case-sensitive list of schemas managed by Flyway.<br/>The first schema will be the one containing the metadata table. |
+| schemas | NO | *The default schema for the database connection* | Case-sensitive list of schemas managed by Flyway.<br/> The first schema in the list will be automatically set as the default one during the migration. It will also be the one containing the metadata table. |
+| createSchemas | NO | true | Whether Flyway should attempt to create the schemas specified in the schemas property. |
 | table | NO | schema_version | The name of Flyway&#x27;s metadata table.<br/>By default (single-schema mode) the metadata table is placed in the default schema for the connection provided by the datasource.<br/>When the *flyway.schemas* property is set (multi-schema mode), the metadata table is placed in the first schema of the list. |
 | callbacks | NO |  | Fully qualified class names of <a href="https://flywaydb.org/documentation/api/javadoc/org/flywaydb/core/api/callback/FlywayCallback">FlywayCallback</a> implementations to use to hook into the Flyway lifecycle. |
 | skipDefaultCallbacks | NO | false | Whether default built-in callbacks (sql) should be skipped. If true, only custom callbacks are used. |
