@@ -58,9 +58,6 @@ Validation fails if
 | stream | false | (Flyway Teams) Whether to stream SQL migrations when executing them. Streaming doesn’t load the entire migration in memory at once. Instead each statement is loaded individually. |
 | oracleSqlplus | false | (Flyway Teams) Enable Flyway’s support for Oracle SQL*Plus commands. |
 | oracleSqlplusWarn | false | (Flyway Teams) Whether Flyway should issue a warning instead of an error whenever it encounters an Oracle SQL*Plus statement it doesn’t yet support. |
-
-
-Validate
 | ignoreFutureMigrations | false | Ignore future migrations when reading the schema history table. These are migrations that were performed by a newer deployment of the application that are not yet available in this version. |
 | ignoreIgnoredMigrations | false | Ignore ignored migrations when reading the schema history table. |
 | ignoreMissingMigrations | false | Ignore missing migrations when reading the schema history table. |
