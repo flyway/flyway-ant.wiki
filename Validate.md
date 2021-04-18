@@ -62,6 +62,7 @@ Validation fails if
 | ignoreIgnoredMigrations | false | Ignore ignored migrations when reading the schema history table. |
 | ignoreMissingMigrations | false | Ignore missing migrations when reading the schema history table. |
 | ignorePendingMigrations | false | Ignore pending migrations when reading the schema history table. These are migrations that are available but have not yet been applied. |
+| ignoreMigrationPatterns |  | (Flyway Teams) Ignore specified migrations during validate. |
 
 ## Sample configuration
 
