@@ -48,6 +48,7 @@ Validation fails if
 | skipDefaultResolvers | false | Whether default built-in resolvers (sql and jdbc) should be skipped. If `true`, only custom resolvers are used. |
 | validateMigrationNaming | false | Whether to ignore migration files whose names do not match the naming conventions. |
 | validateOnMigrate | true | Whether to automatically call validate or not when running migrate. |
+| failOnMissingLocations | false | Whether to fail if a location specified in the `flyway.locations` option doesn't exist. |
 | licenseKey |  | (Flyway Teams) Your Flyway license key (FL01…). |
 | cherryPick |  | (Flyway Teams) A Comma separated list of migrations that Flyway should consider when migrating, undoing, or repairing. Leave blank to consider all discovered migrations. |
 | dryRunOutput | execute agains DB | (Flyway Teams) The file where to output the SQL statements of a migration dry run. If the file specified is in a non-existent directory, Flyway will create all directories and parent directories as needed. |
