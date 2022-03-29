@@ -34,6 +34,7 @@ The schemas are cleaned in the order specified by the `schemas` property.
 | target | latest | The target version up to which Flyway should consider migrations. Migrations with a higher version number will be ignored. Special values: `current` and `latest`. |
 | placeholderPrefix | ${ | The prefix of every placeholder. |
 | placeholderSuffix | } | The suffix of every placeholder. |
+| placeholderSeparator| : | The separator of every placeholder. |
 | placeholderReplacement | true | Whether placeholders should be replaced. |
 | skipDefaultCallbacks | false | Whether default built-in callbacks (sql) should be skipped. If `true`, only custom callbacks are used. |
 | skipDefaultResolvers | false | Whether default built-in resolvers (sql and jdbc) should be skipped. If `true`, only custom resolvers are used. |
