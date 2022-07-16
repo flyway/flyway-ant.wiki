@@ -31,14 +31,14 @@ Flyway Ant plugin provided as an AntLib.
 
 ## Tasks
 
-| Name                 | Description |
-| -------------------- | ------------|
-| [migrate](Migrate)   | Migrates the database. |
-| [clean](Clean)       | Drops all objects in the configured schemas. |
-| [info](Info)         | Prints the details and status information about all the migrations. |
-| [validate](Validate) | Validates the applied migrations against the ones available on the classpath. |
-| [baseline](Baseline) | Baselines an existing database, excluding all migrations up to and including baselineVersion. |
-| [repair](Repair)     | Repairs the metadata table. |
+| Name       | Description |
+| ---------- | ------------|
+| `migrate`  | Migrates the database. |
+| `clean`    | Drops all objects in the configured schemas. |
+| `info`     | Prints the details and status information about all the migrations. |
+| `validate` | Validates the applied migrations against the ones available on the classpath. |
+| `baseline` | Baselines an existing database, excluding all migrations up to and including baselineVersion. |
+| `repair`   | Repairs the metadata table. |
 
 ## Configuration
 
